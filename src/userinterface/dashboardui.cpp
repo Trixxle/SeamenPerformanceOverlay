@@ -694,8 +694,8 @@ void DashboardUI::updateSystemResourceUsage(const SystemResourcesHandler::system
     setSystemRamUsage(systemResourceUsage.ramUsage);
     setSystemVramUsage(systemResourceUsage.vramUsage);
     ui->gpuTemperatureLabel->setText(systemResourceUsage.gpuTemperature >= 0
-        ? QStringLiteral("Temp: %1\u00B0").arg(systemResourceUsage.gpuTemperature)
-        : QStringLiteral("Temp: --\u00B0"));
+        ? QStringLiteral("%1\u00B0C").arg(systemResourceUsage.gpuTemperature)
+        : QStringLiteral("--\u00B0C"));
 }
 
 void DashboardUI::setSmoothFrameRate(float smoothFrameRate) {
